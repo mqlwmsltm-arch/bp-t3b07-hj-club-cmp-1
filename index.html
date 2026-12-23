@@ -333,10 +333,11 @@
  }
  </script>
 <style data-post-index-reader-style="true">
-div[data-post-index-navigation="true"] { display:block !important; visibility:visible !important; padding:12px 20px; text-align:right; }
-div[data-post-index-navigation="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:8px 14px; border:1px solid currentColor; border-radius:6px; color:inherit; text-decoration:none; }
+div[data-post-index-navigation="true"] { display:block !important; visibility:visible !important; position:fixed; right:16px; bottom:16px; z-index:1001; max-width:calc(100% - 32px); padding:0; text-align:right; }
+div[data-post-index-navigation="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:8px 14px; border:1px solid currentColor; border-radius:6px; background:Canvas; color:CanvasText; text-decoration:none; }
 nav.pager, nav.post-pager, nav[data-site-documents="true"] { display:flex !important; visibility:visible !important; flex-wrap:wrap; gap:12px; padding:16px 0; }
 nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:6px 10px; color:inherit; }
+:where(main, article, .content) :where(img), :where(body) > :where(img) { max-width:100%; height:auto; }
 </style></head>
 <body><div data-post-index-navigation="true" aria-label="글 목록 안내"><a href="posts.html">글 목록</a></div>
  <header class="m-body-4qqd">
@@ -345,10 +346,10 @@ nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inlin
  <button class="k-ico-sjg9" id="hamburger-btn" aria-label="메뉴 열기">☰</button>
  <nav class="n-list-ud4t">
  <ul id="nav-list">
- <li style="order:3"><a href="#">비교</a></li>
- <li style="order:1"><a href="#">분기</a></li>
- <li style="order:4"><a href="#">시간대</a></li>
- <li style="order:2"><a href="#">FAQ</a></li>
+ <li style="order:3"><a href="/">비교</a></li>
+ <li style="order:1"><a href="/">분기</a></li>
+ <li style="order:4"><a href="/">시간대</a></li>
+ <li style="order:2"><a href="/">FAQ</a></li>
  </ul>
  </nav>
  </div>
@@ -358,12 +359,21 @@ nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inlin
  <section class="v-nav-hrsu">
  <div class="t-top-rrjz v-nav-hrsu-content">
  <span class="v-nav-hrsu-label">Comparative Guide · Hapjeong</span>
- <h1>합정 클럽 비교<br>하나의 정답은 없다</h1>
+ <div data-bpaas-demoted-h1="1">합정 클럽 비교<br>하나의 정답은 없다</div>
  <p>몇 명이 가는지, 어떤 시간에 도착하는지, 오늘 밤의 목적이 무엇인지에 따라 당신에게 맞는 합정 클럽은 완전히 달라진다. 누군가에겐 완벽한 장소가 당신에겐 최악일 수 있다.</p>
  </div>
  </section>
 
  <article class="t-top-rrjz">
+<!-- bpaas-angle-batch-c1:start -->
+<section data-bpaas-angle="합정 클럽 선택이 인원과 시간과 목적에 따라 뒤집히는 지점">
+<h1>합정 클럽 선택이 인원과 시간과 목적에 따라 뒤집히는 지점</h1>
+<h2>합정 클럽 선택은 인원과 시간과 목적이 바뀌면 왜 뒤집히나요?</h2>
+<p>합정 클럽에는 하나의 정답이 없고 인원 규모와 시간대, 목적이 바뀌면 맞는 선택도 함께 바뀝니다. 방문 조건이 달라질 때마다 이전 평가를 그대로 가져오지 말고 조건부터 다시 맞추는 편이 좋습니다.</p>
+<p>확인 기준: 조건 변화 먼저 확인 · 이전 평가 그대로 쓰지 않기 · 시간대 차이 반영하기. 이 페이지는 t3-합정-클럽 클러스터 중에서도 합정 클럽 선택이 인원과 시간과 목적에 따라 뒤집히는 지점 각도만 다룹니다. 다음 단계로 <a href="https://maphoshirts.com/guide.html">마포 셔츠룸 방문 가이드는 정보 확인 순서를 어떻게 안내하나요?</a>에서 다음 조건을 확정하세요. <a href="/posts/gemini-coverage-20260705-552.html">관련 글 보기</a>에서 같은 각도의 글을 이어 볼 수 있습니다.</p>
+</section>
+<!-- bpaas-angle-batch-c1:end -->
+
  <section class="q-btn-qmkx">
  <span class="x-foot-ktrv">Chapter I</span>
  <h2>소규모 vs 대규모: 준비가 갈리는 지점</h2>
@@ -422,7 +432,7 @@ nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inlin
 
  <div class="k-top-jg3o-border" style="text-align: center; margin-bottom: 3rem;">
  <p style="color:#c5b894; font-weight: 400;">당신이 결정을 미루는 이유는 정보 부족이 아니라, '내 조건'을 정의하지 않았기 때문이다.</p>
- <a href="#" class="v-body-2jgt" style="margin-top: 1rem;">조건별 선택 분기 읽기</a>
+ <a href="/" class="v-body-2jgt" style="margin-top: 1rem;">조건별 선택 분기 읽기</a>
  </div>
 
  </article>
